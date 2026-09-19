@@ -16,6 +16,7 @@ extra-source-files:
 - CHANGELOG.md
 - test/data/*.golden
 - test/data/*.md
+- test/update-cli.sh
 
 flags:
   static:
@@ -70,6 +71,11 @@ tests:
     - -with-rtsopts=-N
     dependencies:
     - base
+    - bytestring
+    - directory
+    - filepath
     - tldr
     - tasty
     - tasty-golden
+    - tasty-hunit
+    - zip-archive
