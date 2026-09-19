@@ -1,12 +1,13 @@
 import Tldr
 import Tldr.Types (ColorSetting(..))
+import qualified UpdateSpec
 import Test.Tasty
 import Test.Tasty.Golden (goldenVsFile)
 import System.IO (withBinaryFile, IOMode(..))
 import Data.Monoid ((<>))
 
 tests :: TestTree
-tests = testGroup "tldr Tests" [goldenTests]
+tests = testGroup "tldr Tests" [goldenTests, UpdateSpec.tests]
 
 goldenTests :: TestTree
 goldenTests = testGroup "Golden tests" [gtests]

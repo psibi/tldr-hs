@@ -39,6 +39,7 @@ jobs:
             set -exuo pipefail
             curl -sSL https://get.haskellstack.org/ | sh -s - -f
             stack test --fast --no-terminal
+            stack exec -- sh test/update-cli.sh
       - name: Static Binary check
         shell: bash
         run: |
