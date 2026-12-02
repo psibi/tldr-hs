@@ -150,7 +150,7 @@ getCheckDirs :: ViewOptions -> [String]
 getCheckDirs voptions =
   case platformOption voptions of
     Nothing -> checkDirs
-    Just platform -> nubOrd $ ["common", platform] <> checkDirs
+    Just platform -> nubOrd $ [platform, "common"] <> checkDirs
 
 getNoColorEnv :: IO ColorSetting
 getNoColorEnv = do
